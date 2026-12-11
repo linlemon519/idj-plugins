@@ -630,6 +630,15 @@
       "adult": false,
       "description": "短剧聚合站：首页、分类、搜索、详情、播放",
       "manifest": "packages/subvod.idjplugin"
+    },
+    {
+      "id": "com.pojiaai.duanjujui",
+      "name": "短剧剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "短剧聚合站：首页、分类、搜索、详情、播放",
+      "manifest": "packages/duanjujui.idjplugin"
     }
   ]
 }
